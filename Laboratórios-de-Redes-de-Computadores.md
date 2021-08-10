@@ -1,1 +1,1 @@
-Aqui estarão disponíveis alguns laboratórios que crio ou replico, com o objetivo de adquirir conhecimento e confiança na configuração de dispositivos de rede. Além de apresentar as topologias, as configurações realizadas estarão disponíveis.
+Aqui estarão disponíveis alguns laboratórios que crio, com o objetivo de adquirir conhecimento e confiança na configuração de dispositivos de rede. Além de apresentar as topologias, as configurações realizadas estarão disponíveis.
