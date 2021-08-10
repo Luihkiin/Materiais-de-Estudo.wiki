@@ -10,6 +10,7 @@
 ### Certo, mas como instalar uma VM utilizando o Vagrant?
 <p> Para isso você deve executar alguns comandos no prompt, como o PowerShell, no caso do Windows, lembrando que os comandos são iguais, independente do seu SO. </p>
 <p> A partir desses dois comandos, sua VM já estará funcionando! </p>
+
 * vagrant init [nomedavm] --> Comando utilizado para iniciar um novo ambiente, o nome da VM refere-se a lista de Boxes encontradas no link: https://app.vagrantup.com/boxes/search
 * vagrant up --> Comando responsável por iniciar a VM
 
