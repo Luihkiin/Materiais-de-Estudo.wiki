@@ -16,7 +16,7 @@
 * vagrant init [nomedavm] --> Comando utilizado para iniciar um novo ambiente, o nome da VM refere-se a lista de Boxes encontradas no link: https://app.vagrantup.com/boxes/search
 * vagrant up --> Comando responsável por iniciar a VM.
 
-Os comandos a seguir são utilizados caso queira ajuda, destruir ou parar a execução da VM.
+Os comandos a seguir são utilizados caso queira ajuda, destruir ou parar a execução da VM:
 
 * vagrant -h --> A partir dele é possível observar todos os comandos disponíveis no vagrant.
 * vagrant destroy --> Com isso, a execução da máquina virtual é encerrada e ela é excluída.
