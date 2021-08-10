@@ -1,3 +1,5 @@
+![](https://www.vagrantup.com/img/og-image.png)
+
 <p> O Vagrant é uma ferramenta utilizada para construir e gerenciar ambientes de máquinas virtuais de forma mais rápida por conta do seu foco em automação. Com isso, ele aumenta a compatibilidade e flexibilidade de ambientes distintos. Pois, por meio do Vagrant é possível executar os mesmos serviços, em sistemas operacionais diferentes. </p>
 <p> Ele pode ser utilizado por equipes de desenvolvimento, para que seja definido um ambiente comum para a execução dos projetos e desse modo, evitar potenciais incompatibilidades devido a variedade de sistemas utilizados pelos desenvolvedores. Mas além de Devs, o Vagrant também pode ser usado por DevOps, Designers e para quem quer praticidade e rapidez na instalação de máquinas virtuais. </p>
 <p> Além disso, essa ferramenta possui termos próprios, a seguir estão listados alguns: </p>
