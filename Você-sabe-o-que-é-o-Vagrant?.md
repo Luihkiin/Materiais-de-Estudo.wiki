@@ -10,7 +10,7 @@
 * Provisioner: Com ele é possível pré-instalar aplicações, definir configurações e ajustes de uma Box através de scripts, caso sua versão inicial não satisfaça as suas necessidades.
 
 ### Certo, mas como instalar uma VM utilizando o Vagrant?
-<p> Após fazer o Download e instalar o Vagrant, você deve executar alguns comandos no prompt, como o PowerShell no caso do Windows, mas o Vagrant também pode ser instalado no Linux ou MacOS. </p>
+<p> Após fazer o download e instalar o Vagrant, você deve executar alguns comandos no prompt, como o PowerShell no caso do Windows, mas o Vagrant também pode ser instalado no Linux ou MacOS. </p>
 <p> Com esses dois comandos, sua VM será instalada e iniciada:</p>
 
 * vagrant init [nomedavm] --> Comando utilizado para iniciar um novo ambiente, o nome da VM refere-se a lista de Boxes encontradas no link: https://app.vagrantup.com/boxes/search
