@@ -1,1 +1,1 @@
-<a href="https://www.linkedin.com/in/nthnysza/"> Perfil do LinkedIn </a> 
+<a href="https://www.linkedin.com/in/nthnysza/"> LinkedIn </a> 
