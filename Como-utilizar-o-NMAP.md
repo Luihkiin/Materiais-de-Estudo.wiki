@@ -12,14 +12,14 @@
 
 <p> Comandos mais comuns: </p>
 
-* nmap <alvo> --> Realiza um scan em diversas portas da pilha TCP/IP
-* nmap -sV <alvo> --> Com este comando você pode detectar os serviços que estão sendo executados no alvo.
-* nmap -A <alvo> --> o parâmetro -A habilita o modo agressivo, o que permite a detecção de S.O. e versão de serviços.
-* nmap -sP <alvo> --> A partir dele você consegue encontrar os hosts ativos em uma rede
-* nmap -p<número da porta> <alvo> --> Utilizado para escanear uma porta específica em um alvo. Pode também escanear uma faixa de portas com uma simples modificação: <br>
-nmap -p<porta inicial>-<porta final> <alvo> <br>
+* nmap [alvo] --> Realiza um scan em diversas portas da pilha TCP/IP
+* nmap -sV [alvo] --> Com este comando você pode detectar os serviços que estão sendo executados no alvo.
+* nmap -A [alvo] --> o parâmetro -A habilita o modo agressivo, o que permite a detecção de S.O. e versão de serviços.
+* nmap -sP [alvo] --> A partir dele você consegue encontrar os hosts ativos em uma rede
+* nmap -p[número da porta] [alvo] --> Utilizado para escanear uma porta específica em um alvo. Pode também escanear uma faixa de portas com uma simples modificação: <br>
+nmap -p[porta inicial]-[porta final] <alvo> <br>
 E outra para todas as portas: <br>
-nmap -p- <alvo> <br>
+nmap -p- [alvo] <br>
 
 <p> Por fim, para obter ajuda sobre o funcionamento dos comandos: </p>
 
