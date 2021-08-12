@@ -27,7 +27,7 @@ nmap -p- [alvo] <br>
 
 # Referências bibliográficas
 
-[https://nmap.org/book/preface.html#preface-intro](https://nmap.org/book/preface.html#preface-intro)
-[http://docente.ifrn.edu.br/josemacedo/disciplinas/2019/2019.1/praticas-de-laboratorio/01-portscan-com-nmap](http://docente.ifrn.edu.br/josemacedo/disciplinas/2019/2019.1/praticas-de-laboratorio/01-portscan-com-nmap)
-[http://www.bosontreinamentos.com.br/seguranca/12-exemplos-de-uso-do-utilitario-nmap/](http://www.bosontreinamentos.com.br/seguranca/12-exemplos-de-uso-do-utilitario-nmap/)
-[https://www.softwaretestinghelp.com/port-scanners/#3_NMap](https://www.softwaretestinghelp.com/port-scanners/#3_NMap)
+[https://nmap.org/book/preface.html#preface-intro](https://nmap.org/book/preface.html#preface-intro) <br>
+[http://docente.ifrn.edu.br/josemacedo/disciplinas/2019/2019.1/praticas-de-laboratorio/01-portscan-com-nmap](http://docente.ifrn.edu.br/josemacedo/disciplinas/2019/2019.1/praticas-de-laboratorio/01-portscan-com-nmap) <br>
+[http://www.bosontreinamentos.com.br/seguranca/12-exemplos-de-uso-do-utilitario-nmap/](http://www.bosontreinamentos.com.br/seguranca/12-exemplos-de-uso-do-utilitario-nmap/) <br>
+[https://www.softwaretestinghelp.com/port-scanners/#3_NMap](https://www.softwaretestinghelp.com/port-scanners/#3_NMap) <br>
