@@ -57,10 +57,13 @@
 <p> Uma observação para o comando crypto. Se você estiver criando o laboratório no Packet Tracer, realizar o comando em duas etapas: </p>
 
 * Switch-TI(config)#crypto key generate rsa
+
 <p> Com isso irá exibir um diálogo sobre a quantidade de bits que a chave irá ter, então digite a quantidade escolhida </p>
+
 * Switch-TI(config)#2048
 
 <p> Com isso, a configuração do ssh está quase concluída. Devemos apenas "ensinar" a linha vty para que ela utilize essas informações </p>
+
 * Switch-TI(config)# line vty 0 4
 * Switch-TI(config)# transport input ssh
 * Switch-TI(config)# login local
