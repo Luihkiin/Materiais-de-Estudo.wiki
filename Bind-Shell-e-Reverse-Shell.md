@@ -8,6 +8,6 @@
 
 ## Referências Bibliográficas
 
-<p> [https://tiagosouza.com/reverse-shell-cheat-sheet-bind-shell/](https://tiagosouza.com/reverse-shell-cheat-sheet-bind-shell/) </p>
-<p> [https://medium.com/@PenTest_duck/bind-vs-reverse-vs-encrypted-shells-what-should-you-use-6ead1d947aa9](https://medium.com/@PenTest_duck/bind-vs-reverse-vs-encrypted-shells-what-should-you-use-6ead1d947aa9) </p>
-<p> [https://www.devmedia.com.br/netcat-o-canivete-suico-tcp-ip-revista-infra-magazine-8/26299](https://www.devmedia.com.br/netcat-o-canivete-suico-tcp-ip-revista-infra-magazine-8/26299) </p>
+[https://tiagosouza.com/reverse-shell-cheat-sheet-bind-shell/](https://tiagosouza.com/reverse-shell-cheat-sheet-bind-shell/) <br>
+[https://medium.com/@PenTest_duck/bind-vs-reverse-vs-encrypted-shells-what-should-you-use-6ead1d947aa9](https://medium.com/@PenTest_duck/bind-vs-reverse-vs-encrypted-shells-what-should-you-use-6ead1d947aa9) <br>
+[https://www.devmedia.com.br/netcat-o-canivete-suico-tcp-ip-revista-infra-magazine-8/26299](https://www.devmedia.com.br/netcat-o-canivete-suico-tcp-ip-revista-infra-magazine-8/26299) <br>
