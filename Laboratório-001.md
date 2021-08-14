@@ -10,21 +10,21 @@
 
 <p> Esta LAN será a nossa DMZ, ou seja, é uma rede em que o tráfego originário da Internet é permitido seletivamente e o tráfego originário da LAN-10 será permitido. No entanto, o tráfego originado na DMZ e destinado a LAN-10 será negado seletivamente. Explicarei o motivo mais adiante. </p>
 
-<p> DHCP-DMZ </p>
+### DHCP-DMZ
 <p> Este será o nosso servidor DHCP para a rede Filial. </p>
 
 * IP: 192.168.0.37
 * Máscara: 255.255.255.224, ou seja /27
 * Gateway: 192.168.0.33
 
-<p> HTTPS-DMZ (AAA-DMZ, irei alterar a imagem) </p>
+### HTTPS-DMZ (AAA-DMZ, irei alterar a imagem)
 <p> Este será o servidor HTTPS que hospedara a página da nossa empresa (não irei configurar uma página WEB, pois meu computador não suporta imagens QEMU, para que seja possível emular um SO para hospedar a página. </p>
 
 * IP: 192.168.0.38
 * Máscara: 255.255.255.224 (/27)
 * Gateway: 192.168.0.33
 
-<p> Switch-TI </p>
+### Switch-TI
 <p> Primeiro vamos desativar a resolução de nomes automática, para nos poupar tempo quando errarmos alguma sintaxe. </p>
 
 * Switch(config)# no ip domain-lookup
