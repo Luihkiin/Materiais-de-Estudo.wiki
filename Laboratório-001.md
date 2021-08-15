@@ -74,8 +74,21 @@
 
 * Switch-TI(config)# service password-encryption	
 
+<p> É recomendado ter o NTP configurado em seu dispositivo, para que as mensagens de log estejam com o horário correto e seja mais fácil de detectar problemas e instabilidades na rede. Para configurá-lo podemos utilizar um servidor NTP ou configurar o horário localmente, que é o que faremos nesse laboratório.</p>
+
+<p> Exemplo: </p>
+
+* Switch-TI# clock set [hh:mm:ss] [dia] [mês] [ano]
+
+<p> Aplicando o comando : </p> 
+
+* Switch-TI# clock set 17:31:00 15 Aug 2021
+
+<p> Para visualizar o horário do seu dispositivo: </p>
+
+* Switch-TI# show clock
+
 <p> Configurações para desenvolver (ARTIGO EM CONSTRUÇÃO): </p>
--Configurar NTP;
 -Configurar VLANS;
 	VLAN 100: VLAN-DMZ | IP: 192.168.0.34/27
 	VLAN 10: VLAN-INFRA | IP: 192.168.0.66/27
