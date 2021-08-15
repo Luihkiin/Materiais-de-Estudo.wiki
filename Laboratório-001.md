@@ -88,12 +88,47 @@
 
 * Switch-TI# show clock
 
+<p> Agora chegou a hora de configurar as VLANs. Elas separam lógicamente as redes que estão conectadas em um switch e é uma ótima escolha para segmentar redes. </p>
+<p> Iremos começar com a VLAN 100, configuraremos o nome da VLAN, a interface, o endereço e uma descrição para que seja mais fácil de identificá-la: </p>
+
+* Switch-TI(config)# vlan 100
+* Switch-TI(config-vlan)# name VLAN-DMZ-100
+* Switch-TI(config-vlan)# exit
+
+<p> Com os comandos acima, a VLAN 100 foi criada e possui um nome, agora devemos configurar um endereço para então atribui-la a uma interface. </p>
+
+* Switch-TI(config)# int vlan 100
+* Switch-TI(config-if)# description VLAN-DMZ
+* Switch-TI(config-if)# ip address 192.168.0.34 255.255.255.224
+* Switch-TI(config-if)# no shutdown
+* Switch-TI(config-if)# exit
+
+<p> De acordo com nossa topologia, as interfaces pertencentes a LAN 100 são e0/2 e 0/3, portanto vamos configurá-las: </p>
+
+* Switch-TI(config)# int range e0/2-3
+* Switch-TI(config-if-range)# switchport mode access
+* Switch-TI(config-if-range)# switchport access vlan 100
+* Switch-TI(config-if-range)# exit
+
+<p> Pronto, as duas interfaces estão atribuídas à VLAN 100. Agora vamos configurar a VLAN 10: </p>
+
 <p> Configurações para desenvolver (ARTIGO EM CONSTRUÇÃO): </p>
+
 -Configurar VLANS;
-	VLAN 100: VLAN-DMZ | IP: 192.168.0.34/27
-	VLAN 10: VLAN-INFRA | IP: 192.168.0.66/27
+
+
+	Criar a vlan 10;
+	Nomeá-la;
+	Sair;
+	
+	Entrar na interface da VLAN 10;
+	Atribuir uma descrição; VLAN-INFRA; (config-if)# description
+	Atribuir um IP; 192.168.0.66 255.255.255.224
+	Ligar a interface; no shutdown
+	Sair;
+
+
 -Atribuir interfaces às VLANs;
-	VLAN 100 - e0/2; e0/3
 	VLAN 10 - e0/1
 -Definir o gateway padrão;
 	192.168.0.33
